@@ -1,0 +1,6 @@
+# Ce projet utilise uniquement des modules standards de Python 3.
+# Aucune installation via pip n'est requise.
+# Cependant, Ghostscript doit être installé sur le système.
+
+# Dépendances système (non installables via pip) :
+# - Ghostscript (gs)

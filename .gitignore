@@ -1,0 +1,14 @@
+# Fichiers PDF à exclure (sources et résultats temporaires)
+*.pdf
+
+# Dossier de sortie des fusions
+fusion_resultat/
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+
+# Fichiers de cache Python
+__pycache__/
+*.py[cod]
+*$py.class
